@@ -27,4 +27,4 @@ curl -fsSL https://raw.githubusercontent.com/<your-username>/yt-smart-codec/main
 *(Optional)* Copy `script-opts/yt_smart_codec.conf` to `~/.config/mpv/script-opts/yt_smart_codec.conf` to customize options—for example, setting `max_av1_res=1440` if your GPU lacks hardware AV1 decoding and you want 4K kept on VP9.
 
 ## License
-[MIT](LICENSE)
+[GPL-3.0](LICENSE)
