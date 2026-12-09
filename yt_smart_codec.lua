@@ -12,7 +12,7 @@ local o = {
     av1_vs_vp9_min_ratio = 0.90, -- Pick AV1 if exact filesize >= 90% of VP9
     max_res = 0,                 -- Max video resolution (0 = unlimited, or obeys height<=N in ytdl-format)
     min_av1_res = 0,             -- Optional: disallow AV1 below this tier (0 = all resolutions)
-    max_av1_res = 0,             -- Optional: disallow AV1 above this tier (0 = all resolutions; set 1440 to keep 4K on NVDEC VP9)
+    max_av1_res = 0,             -- Optional: disallow AV1 above this tier (0 = all resolutions; set 1440 to keep 4K on VP9)
     prefer_sdr = false,          -- Set yes to prefer SDR over HDR
     osd_notify = false,          -- Show selection on OSD when playback starts
 }
@@ -248,7 +248,7 @@ local function choose_best_format(formats)
     elseif best_vp9 then
         chosen = best_vp9
         reason = not av1_allowed(best_vp9.res_tier)
-            and ("NVDEC VP9 (AV1 limited to " .. av1_range_desc() .. ")")
+            and ("VP9 (AV1 limited to " .. av1_range_desc() .. ")")
             or "only VP9 in tier"
     elseif best_av1 then
         chosen = best_av1
