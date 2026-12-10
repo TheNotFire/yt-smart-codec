@@ -521,3 +521,4 @@ mp.register_event("file-loaded", function()
         pending_osd = nil
     end
 end)
+
